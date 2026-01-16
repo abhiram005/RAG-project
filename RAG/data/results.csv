@@ -1,0 +1,19 @@
+question,expected,generated,similarity,correct
+What is NAV in mutual funds?,Net Asset Value,unanswerable,0.71,True
+Explain SIP.,Systematic Investment Plan,negative,0.63,False
+What are equity funds?,Funds that invest in stocks,mutual funds,0.873,True
+Define debt funds.,Funds that invest in bonds or fixed income,mutual funds,0.868,True
+What is a mutual fund?,A pooled investment vehicle,a financial vehicle,0.882,True
+What are index funds?,Funds that track a market index,mutual fund or exchange traded fund,0.848,True
+What is diversification in investment?,Spreading investment to reduce risk,The main advantage of mutual funds,0.812,True
+Define asset allocation.,Distribution of investment across asset types,mutual funds are managed by professional fund managers who allocate the fund s assets and attempt to produce capital gains or income for investors,0.801,True
+What is a balanced fund?,A fund that invests in both equity and debt,A mutual fund,0.866,True
+Explain expense ratio.,Annual fee charged by mutual funds,negative,0.636,False
+What is portfolio management?,managing investments to achieve specific goals,"the process of setting goals, evaluating resources, and creating strategies to manage income, spending, and investments effectively",0.88,True
+What are derivatives?,Financial contracts derived from underlying assets,What is the narrator discussing ?,0.694,False
+What is market capitalization?,Total value of a company's shares,What is the most likely event that will happen during the next few days?,0.719,True
+Define blue chip stocks.,Stocks of well-established companies,A).,0.774,True
+What is portfolio diversification?,Reducing risk by investing in varied assets,mutual funds,0.811,True
+Explain risk management in finance.,Identifying and minimizing financial risks,Financial planning,0.863,True
+What is a bond yield?,Return an investor gets on a bond,(iii).,0.719,True
+Define return on investment.,Profit earned relative to investment cost,annual return,0.827,True
